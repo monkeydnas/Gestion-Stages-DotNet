@@ -17,7 +17,7 @@ public class AdministrateursController : ControllerBase
     }
 
     [HttpGet]
-    public async Task<ActionResult<IEnumerable<{ent}ResponseDto>>> GetAll()
+    public async Task<ActionResult<IEnumerable<AdministrateurResponseDto>>> GetAll()
     {
         var items = await _context.Administrateurs.AsNoTracking().Select(x => new AdministrateurResponseDto
         {

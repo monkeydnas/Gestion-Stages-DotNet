@@ -17,7 +17,7 @@ public class ConventionsController : ControllerBase
     }
 
     [HttpGet]
-    public async Task<ActionResult<IEnumerable<{ent}ResponseDto>>> GetAll()
+    public async Task<ActionResult<IEnumerable<ConventionResponseDto>>> GetAll()
     {
         var items = await _context.Conventions.AsNoTracking().Select(x => new ConventionResponseDto
         {

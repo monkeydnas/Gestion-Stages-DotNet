@@ -17,7 +17,7 @@ public class CandidaturesController : ControllerBase
     }
 
     [HttpGet]
-    public async Task<ActionResult<IEnumerable<{ent}ResponseDto>>> GetAll()
+    public async Task<ActionResult<IEnumerable<CandidatureResponseDto>>> GetAll()
     {
         var items = await _context.Candidatures.AsNoTracking().Select(x => new CandidatureResponseDto
         {

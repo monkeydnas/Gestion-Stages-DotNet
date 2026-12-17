@@ -17,7 +17,7 @@ public class RapportStagesController : ControllerBase
     }
 
     [HttpGet]
-    public async Task<ActionResult<IEnumerable<{ent}ResponseDto>>> GetAll()
+    public async Task<ActionResult<IEnumerable<RapportStageResponseDto>>> GetAll()
     {
         var items = await _context.RapportStages.AsNoTracking().Select(x => new RapportStageResponseDto
         {
