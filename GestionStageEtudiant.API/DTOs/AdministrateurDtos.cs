@@ -1,15 +1,18 @@
 using System.ComponentModel.DataAnnotations;
+using GestionStageEtudiant.API.Middleware;
 
 namespace GestionStageEtudiant.API.DTOs;
 
 public class AdministrateurCreateDto
 {
     [Required]
-    [MaxLength(150)]
+    [MaxLength(100)]
     public string Nom { get; set; } = string.Empty;
     [Required]
+    [MaxLength(100)]
     public string Prenom { get; set; } = string.Empty;
     [Required]
+    [EmailAddress]
     [MaxLength(150)]
     public string Email { get; set; } = string.Empty;
     [Required]
@@ -20,10 +23,14 @@ public class AdministrateurCreateDto
 public class AdministrateurUpdateDto
 {
     [Required]
+    [MaxLength(100)]
     public string Nom { get; set; } = string.Empty;
     [Required]
+    [MaxLength(100)]
     public string Prenom { get; set; } = string.Empty;
     [Required]
+    [EmailAddress]
+    [MaxLength(150)]
     public string Email { get; set; } = string.Empty;
     [Required]
     public string MotDePasse { get; set; } = string.Empty;
@@ -32,7 +39,9 @@ public class AdministrateurUpdateDto
 public class AdministrateurResponseDto
 {
     public int IdAdmin { get; set; }
+    [MaxLength(100)]
     public string Nom { get; set; } = string.Empty;
+    [MaxLength(100)]
     public string Prenom { get; set; } = string.Empty;
     public string Email { get; set; } = string.Empty;
 }
